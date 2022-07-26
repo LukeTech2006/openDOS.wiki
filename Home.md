@@ -1,3 +1,4 @@
+![](https://imgur.com/SpFz0fW.png)
 Welcome to the openNT wiki!
 Here you can find everything about this DOS-Type Operating Systems Consumer-, Embed- or Graphics Version.
 
